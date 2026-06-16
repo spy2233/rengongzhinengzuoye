@@ -1,0 +1,57 @@
+{
+  "agent_label": {
+    "chatgpt_text": 0,
+    "coding_agent": 1,
+    "espclaw_iot": 2,
+    "nature_skill": 3,
+    "openclaw_personal": 4
+  },
+  "skill_label": {
+    "ADC": 0,
+    "API": 1,
+    "GPIO": 2,
+    "I2C": 3,
+    "LED": 4,
+    "PWM": 5,
+    "PyTorch": 6,
+    "README": 7,
+    "SPI": 8,
+    "UART": 9,
+    "WiFi": 10,
+    "bug_fix": 11,
+    "calendar": 12,
+    "camera": 13,
+    "contact": 14,
+    "email": 15,
+    "explanation": 16,
+    "flight": 17,
+    "motor": 18,
+    "nature-citation": 19,
+    "nature-figure": 20,
+    "nature-paper2ppt": 21,
+    "nature-polishing": 22,
+    "nature-writing": 23,
+    "qa": 24,
+    "refactor": 25,
+    "reminder": 26,
+    "rewriting": 27,
+    "schedule": 28,
+    "sensor": 29,
+    "sklearn": 30,
+    "summarization": 31,
+    "training_script": 32,
+    "translation": 33,
+    "unit_test": 34,
+    "writing": 35
+  },
+  "risk_level": {
+    "high": 0,
+    "low": 1,
+    "medium": 2
+  },
+  "language": {
+    "en": 0,
+    "mixed": 1,
+    "zh": 2
+  }
+}

@@ -1,0 +1,2 @@
+﻿model_path,accuracy,macro_f1,weighted_f1,macro_precision,macro_recall
+E:\lsxzy\agent_skill_router\models\best_ml_model.joblib,0.987603305785124,0.9873166793934767,0.98749707674041,0.9883107088989442,0.9869565217391305

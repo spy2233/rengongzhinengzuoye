@@ -1,0 +1,11 @@
+                   precision    recall  f1-score   support
+
+     chatgpt_text       0.98      1.00      0.99        51
+     coding_agent       1.00      0.93      0.97        46
+      espclaw_iot       0.96      1.00      0.98        49
+     nature_skill       1.00      1.00      1.00        49
+openclaw_personal       1.00      1.00      1.00        47
+
+         accuracy                           0.99       242
+        macro avg       0.99      0.99      0.99       242
+     weighted avg       0.99      0.99      0.99       242

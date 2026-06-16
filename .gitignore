@@ -1,0 +1,30 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local/editor files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Streamlit local config
+.streamlit/secrets.toml
+
+# Render QA intermediates
+reports/docx_render/
+
+# Large ad-hoc local artifacts
+*.zip
+*.7z

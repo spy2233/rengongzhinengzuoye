@@ -1,0 +1,11 @@
+{
+  "backend": "fallback_tfidf_sgd",
+  "classes": [
+    "chatgpt_text",
+    "coding_agent",
+    "espclaw_iot",
+    "nature_skill",
+    "openclaw_personal"
+  ],
+  "reason": "Used when local Transformers model is unavailable or training fails."
+}
